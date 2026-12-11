@@ -63,7 +63,7 @@ function localMediaPath(path) {
 }
 function mountGallery(id, photos) {
   const container = document.getElementById(id);
-  if (!Array.isArray(photos)) return;
+  if (!container || !Array.isArray(photos)) return;
   for (const photo of photos) {
     const src = localMediaPath(photo.src);
     if (!src || !photo.alt) continue;
